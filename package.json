@@ -1,0 +1,15 @@
+{
+  "name": "certchain",
+  "version": "1.0.0",
+  "description": "Digital Certificate Verification System using Blockchain",
+  "scripts": {
+    "install:all":        "cd blockchain && npm install --legacy-peer-deps && cd ../backend && npm install && cd ../frontend && npm install",
+    "blockchain":         "cd blockchain && npx hardhat node",
+    "deploy":             "cd blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "backend":            "cd backend && npm run dev",
+    "frontend":           "cd frontend && npm start",
+    "seed":               "cd backend && npm run seed"
+  },
+  "keywords": ["blockchain","ethereum","certificates","solidity","react","nodejs"],
+  "license": "MIT"
+}
